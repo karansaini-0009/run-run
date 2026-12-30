@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    position: fixed;
+    inset: 0;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    overscroll-behavior: none;
+    background-color: #141716;
+    color: #f3ede2;
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  canvas {
+    display: block;
+    touch-action: none;
+  }
+}
+
+.safe-hud-pad {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+  padding-right: max(0.75rem, env(safe-area-inset-right));
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  padding-left: max(0.75rem, env(safe-area-inset-left));
+}
+
+.font-display {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+.hud-num {
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9), 0 0 2px rgba(0, 0, 0, 0.95);
+}
+
+.sharpen-pass canvas {
+  filter: contrast(1.06) saturate(1.05);
+}
+
+/* Temple Run carved stone & hammered antique gold plaques (zero backdrop-blur) */
+.temple-stone-panel {
+  background: linear-gradient(180deg, #2d251d 0%, #1d1712 52%, #15100c 100%);
+  border: 2px solid #9e7331;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 224, 150, 0.25),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.7),
+    0 14px 36px rgba(0, 0, 0, 0.75);
+}
+
+.temple-stone-sub {
+  background: linear-gradient(180deg, #251f18 0%, #18130f 100%);
+  border: 1px solid rgba(196, 148, 70, 0.38);
+  box-shadow: inset 0 1px 0 rgba(255, 224, 150, 0.12);
+}
+
+.temple-gold-btn {
+  background: linear-gradient(180deg, #ffd36b 0%, #e5a336 52%, #b87619 100%);
+  border: 2px solid #ffebb3;
+  color: #1f1407;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -2px 0 rgba(102, 58, 6, 0.65),
+    0 8px 22px rgba(0, 0, 0, 0.65);
+}
+
+.temple-gold-btn:hover {
+  filter: brightness(1.06);
+}
+
+.temple-stone-btn {
+  background: linear-gradient(180deg, rgba(46, 38, 30, 0.94) 0%, rgba(25, 20, 15, 0.96) 100%);
+  border: 1.5px solid rgba(212, 160, 74, 0.58);
+  color: #f6ead2;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 225, 160, 0.16),
+    0 4px 12px rgba(0, 0, 0, 0.55);
+}
+
+.temple-stone-btn:hover {
+  border-color: #ffcf6d;
+}
+
+/* Clean scrollbar for modals */
+.studio-scroll {
+  touch-action: pan-y;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.studio-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.studio-scroll::-webkit-scrollbar-track {
+  background: rgba(18, 16, 13, 0.9);
+}
+
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: rgba(212, 160, 74, 0.35);
+  border-radius: 4px;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 160, 74, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Sanctum Run</string>
+    <string name="title_activity_main">Sanctum Run</string>
+    <string name="package_name">com.sanctumrun.app</string>
+    <string name="custom_url_scheme">com.sanctumrun.app</string>
+</resources>

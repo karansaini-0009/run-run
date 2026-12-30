@@ -1,0 +1,12 @@
+{
+  "appId": "com.sanctumrun.app",
+  "appName": "Sanctum Run",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#141716",
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

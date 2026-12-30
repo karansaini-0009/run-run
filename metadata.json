@@ -1,0 +1,6 @@
+{
+  "name": "Sanctum Run",
+  "description": "A 3D PBR Emerald Jungle endless runner playable in the browser with Three.js WebGL, rigged GLB characters, depth-buffer SSAO, and Armory upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
